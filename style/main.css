@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: transparent;
+  color: #112f58;
+  line-height: 1.85;
+}
+
+h1, h2 {
+  font-family: 'Merriweather', serif;
+  text-shadow: 1px 1px 8px rgba(214,229,255,0.7);
+}
+
+.drop-shadow-sm-header {
+  text-shadow: 0 3px 10px rgba(214, 229, 255, 0.8);
+}
+
+.drop-shadow-footer {
+  text-shadow: 0 1px 5px rgba(84, 141, 191, 0.55);
+}
+
+/* Анимации сдвига и плавного появления */
+@keyframes slideInLeftFade {
+  0% {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes slideInRightFade {
+  0% {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.card-left {
+  opacity: 0;
+  animation: slideInLeftFade 1s ease forwards;
+  animation-delay: 0.3s;
+  background: rgba(255 255 255 / 0.15);
+  padding: 3rem;
+  border-radius: 24px;
+  box-shadow: 0 5px 24px rgba(17, 47, 88, 0.45);
+}
+
+.card-right {
+  opacity: 0;
+  animation: slideInRightFade 1s ease forwards;
+  animation-delay: 0.5s;
+  background: rgba(255 255 255 / 0.15);
+  padding: 3rem;
+  border-radius: 24px;
+  box-shadow: 0 5px 24px rgba(17, 47, 88, 0.45);
+}
+
+.card-left:hover, .card-right:hover {
+  box-shadow: 0 9px 40px rgba(17, 47, 88, 0.65);
+  cursor: default;
+}
+
+/* Навыки, портфолио, отзывы стили */
+ul {
+  padding-left: 1.2rem;
+  list-style-type: disc;
+}
+
+blockquote {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  font-style: italic;
+  box-shadow: 0 7px 28px rgba(17, 47, 88, 0.15);
+  color: #27364c;
+}
+
+/* Форма */
+.form-label {
+  font-weight: 700;
+  color: #112f58;
+  margin-bottom: 0.6rem;
+  display: block;
+}
+
+.form-input {
+  width: 100%;
+  padding: 1.4rem 1.8rem;
+  border-radius: 24px;
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #112f58;
+  border: 2px solid #b3d9f2;
+  background-color: #ffffff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #5ac1de;
+  box-shadow: 0 0 15px #8ee2d8;
+}
+
+.form-error {
+  color: #ea5555;
+  font-size: 1rem;
+  margin-top: 0.35rem;
+  transition: opacity 0.3s ease;
+}
+
+.form-button {
+  background: #5ac1de;
+  color: white;
+  font-weight: 900;
+  font-size: 1.5rem;
+  padding: 1.3rem 0;
+  border-radius: 48px;
+  box-shadow: 0 15px 42px rgba(90, 193, 222, 0.55);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+.form-button:hover {
+  background: #4a83ae;
+  box-shadow: 0 18px 48px rgba(74, 131, 174, 0.75);
+}
+
+.form-button:focus-visible {
+  outline: 3px solid #8ee2d8;
+  outline-offset: 5px;
+}
+
+/* Убираем скролл в textarea */
+textarea {
+  resize: none;
+  scrollbar-width: none;
+}
+textarea::-webkit-scrollbar {
+  display: none;
+}
+
+footer {
+  background: linear-gradient(90deg, #5ac1de 0%, #4a83ae 100%);
+  color: #d6e5ff;
+  font-family: 'Merriweather', serif;
+  user-select: none;
+  padding: 3rem 0;
+  font-size: 1rem;
+}

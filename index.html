@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Визитка | Имя Фамилия</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+  <!-- Кастомные стили -->
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body class="min-h-screen flex flex-col bg-gradient-to-br from-[#8ee2d8] via-[#5ac1de] to-[#4a83ae] font-roboto text-[#1a2c4a] leading-relaxed">
+
+<main class="container mx-auto px-12 py-28 max-w-7xl flex-grow">
+
+  <header class="mb-32 text-center select-none">
+    <h1 class="text-7xl font-merriweather font-bold tracking-tight mb-4 drop-shadow-sm-header">
+      Имя Фамилия
+    </h1>
+    <p class="text-2xl uppercase font-semibold tracking-wide text-[#d6e5ff]">
+      Веб-разработчик &amp; Дизайнер
+    </p>
+  </header>
+
+  <section class="max-w-5xl mx-auto grid md:grid-cols-2 gap-28">
+    <article class="card card-left slide-in-left">
+      <h2 class="text-4xl font-semibold mb-8 border-b-4 border-[#d6e5ff] pb-3">
+        Обо мне
+      </h2>
+      <p class="text-xl font-normal leading-relaxed">
+        Создаю минималистичные сайты с плавным переходом мятного в синий, приятной типографикой и большим «воздухом», для комфортного восприятия и лёгкости.
+      </p>
+    </article>
+
+    <article class="card card-right slide-in-right">
+      <h2 class="text-4xl font-semibold mb-8 border-b-4 border-[#d6e5ff] pb-3">
+        Услуги
+      </h2>
+      <ul class="list-disc pl-6 space-y-5 text-xl font-semibold">
+        <li>Минималистичные сайты с плавными градиентами</li>
+        <li>Адаптивная вёрстка, отлично смотрится на всех устройствах</li>
+        <li>Оптимизация под производительность и SEO</li>
+        <li>Поддержка и сопровождение проектов</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="max-w-5xl mx-auto mt-36">
+    <h2 class="text-4xl font-merriweather font-bold mb-10 border-b-4 border-[#5ac1de] pb-3 text-center">
+      Навыки
+    </h2>
+    <ul class="grid grid-cols-2 md:grid-cols-4 gap-10 text-lg text-[#1a2c4a] font-semibold max-w-3xl mx-auto">
+      <li>HTML / CSS</li>
+      <li>JavaScript</li>
+      <li>React</li>
+      <li>TypeScript</li>
+      <li>Tailwind CSS</li>
+      <li>Node.js</li>
+      <li>Git и GitHub</li>
+      <li>Адаптивная вёрстка</li>
+    </ul>
+  </section>
+
+  <section class="max-w-6xl mx-auto mt-36">
+    <h2 class="text-4xl font-merriweather font-bold mb-12 border-b-4 border-[#5ac1de] pb-3 text-center">
+      Портфолио
+    </h2>
+    <div class="grid gap-12 md:grid-cols-3 max-w-6xl mx-auto">
+      <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow cursor-pointer">
+        <h3 class="text-xl font-semibold mb-3">Проект 1</h3>
+        <p class="text-gray-700">Описание первого проекта, ключевые технологии, задачи и результат.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow cursor-pointer">
+        <h3 class="text-xl font-semibold mb-3">Проект 2</h3>
+        <p class="text-gray-700">Описание второго проекта с акцентом на функциональность и дизайн.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-2xl transition-shadow cursor-pointer">
+        <h3 class="text-xl font-semibold mb-3">Проект 3</h3>
+        <p class="text-gray-700">Краткое описание третьего проекта с результатами и отзывами.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-5xl mx-auto mt-36">
+    <h2 class="text-4xl font-merriweather font-bold mb-12 border-b-4 border-[#5ac1de] pb-3 text-center">
+      Отзывы
+    </h2>
+    <div class="space-y-12 max-w-4xl mx-auto">
+      <blockquote class="bg-white rounded-lg shadow-lg p-8 italic text-gray-800">
+        "Отличный профессионал, выполнил работу быстро и качественно. Рекомендую!"
+      </blockquote>
+      <blockquote class="bg-white rounded-lg shadow-lg p-8 italic text-gray-800">
+        "Замечательные навыки и внимательное отношение к деталям. Очень доволен сотрудничеством."
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="max-w-lg mx-auto mt-36 bg-white bg-opacity-90 rounded-3xl shadow-lg p-16 backdrop-blur-sm border border-[#7dd9e6]">
+    <h2 class="card-title border-b border-[#7dd9e6] pb-6 mb-12 text-center text-3xl font-semibold">
+      Связаться со мной
+    </h2>
+    <form id="contactForm" novalidate class="space-y-10">
+      <div>
+        <label for="name" class="form-label">Имя</label>
+        <input id="name" name="name" type="text" aria-describedby="nameError" required class="form-input" />
+        <p id="nameError" class="form-error hidden">Пожалуйста, введите имя.</p>
+      </div>
+      <div>
+        <label for="email" class="form-label">Email</label>
+        <input id="email" name="email" type="email" aria-describedby="emailError" required class="form-input" />
+        <p id="emailError" class="form-error hidden">Введите корректный email.</p>
+      </div>
+      <div>
+        <label for="message" class="form-label">Сообщение</label>
+        <textarea id="message" name="message" rows="6" aria-describedby="messageError" required class="form-input resize-none"></textarea>
+        <p id="messageError" class="form-error hidden">Напишите сообщение.</p>
+      </div>
+      <button type="submit" class="form-button w-full text-2xl font-bold py-5 rounded-3xl">Отправить</button>
+      <p id="formSuccess" class="form-success hidden text-center mt-10 text-green-700 font-semibold text-xl">Спасибо! Ваше сообщение отправлено.</p>
+    </form>
+  </section>
+</main>
+
+<footer class="text-center py-12 text-sm text-[#d6e5ff] font-merriweather bg-gradient-to-r from-[#5ac1de] to-[#4a83ae] drop-shadow-footer select-none mt-40">
+  &copy; 2025 Имя Фамилия. Все права защищены.
+</footer>
+
+<script src="scripts/main.js"></script>
+</body>
+</html>
